@@ -1,0 +1,59 @@
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 10px;
+
+}
+
+.card {
+    padding: 10px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    width: 400px;
+    height: 500px;
+    text-align: center;
+    img{
+        width: 200px;
+        height: 220px;
+    }
+    .btns{
+        display: flex;
+        
+        gap: 5px;
+        justify-content: center;
+        cursor: pointer;
+       
+    button{
+        display: flex;
+       background-color: black;
+       color: white;
+       padding: 3px;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: blue;
+       
+    }
+}
+}
+.card:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+}

@@ -1,0 +1,21 @@
+.nav-container {
+    .nav {
+        height: 60px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: #089a40;
+        color: black;
+
+        a {
+            text-transform: capitalize;
+            font-size: 18px;
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+
+        }
+    }
+}

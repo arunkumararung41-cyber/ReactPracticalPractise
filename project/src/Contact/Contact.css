@@ -1,0 +1,29 @@
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+.text4 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    input{
+    text-align: center;
+    padding: 8px;
+    background-color: rgb(28, 230, 129);
+    }
+}
+.btns1{
+    margin-top: 10px;
+     display: flex;
+     gap: 15px;
+
+    button{
+    display: flex;
+     padding: 5px;
+    color: white;
+    background-color: black;
+    }
+}

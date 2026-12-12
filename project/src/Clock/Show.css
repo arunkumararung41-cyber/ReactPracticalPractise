@@ -1,0 +1,40 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.show-container{
+    height: 100vh;
+    background-color: aqua;
+}
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40vh;
+    h1{
+        color: white;
+        text-transform: capitalize;
+    }
+}
+.cc{
+    display: flex;
+    justify-content: center;
+}
+.c{
+    background-color: white;
+    color:black;
+     position: relative;
+    top: -90px;
+    height: 30vh;
+    border: 2px solid black;
+
+    outline: 2px solid white;
+   outline-offset: 10px;
+   box-shadow: 6px 6px 6px gray;
+    border-radius: 50%;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}

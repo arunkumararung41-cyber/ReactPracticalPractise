@@ -1,0 +1,67 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+.app-container{
+  display: flex;
+  flex-direction: column; 
+  
+  form{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+    input{
+      background-color: rgb(19, 209, 9);
+      color: black;
+  width: 250px;
+  padding: 10px;
+  text-align: center;
+  font-size: 15px;
+  
+  
+}
+    button{
+      font-size: 20px;
+      padding: 10px;
+      background-color: black;
+      color: white;
+    }
+  }
+  .cards2{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    .card2{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+  .text5{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    width: 300px;
+    background-color: rgb(9, 239, 239);
+    padding: 10px;
+    p{
+      color: black;
+      font-size: 20px;
+      padding: 3px;
+    }
+    button{
+      color: white;
+      font-size: 15px;
+      background-color: rgb(233, 13, 13);
+      width: 60px;
+    }
+  }
+}
