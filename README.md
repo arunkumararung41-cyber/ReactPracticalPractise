@@ -151,7 +151,7 @@ react-practice/
 
 ### 1. Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/arunkumararung41-cyber/ReactPracticalPractise.git
 
 
 ### 2. Navigate to the Project Directory
